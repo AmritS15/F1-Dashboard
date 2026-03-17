@@ -19,24 +19,33 @@ A Java Swing application displaying Formula One championship standings, construc
 
 ## How to Run
 
-**One JAR runs on both Mac and Windows** (requires Java 11+).
+**You must build the app before launching.** Double-clicking the launcher will not work until you have run the build step.
 
-### Mac
-- Double-click **`F1-Dashboard.command`** (or run `./run.sh`)
+### Step 1: Build (required, do this first)
 
-### Windows
-- Double-click **`Launch F1-Dashboard.bat`** (or run `run.bat`)
+Open a terminal in the project folder and run:
 
-### From terminal (any platform)
 ```bash
-# Build once
 mvn package -DskipTests
+```
 
-# Run the executable JAR
+This creates `target/F1-Dashboard.jar`. You only need to build once (or after changing the source code).
+
+### Step 2: Launch
+
+**Mac:** Double-click **`F1-Dashboard.command`** (or run `./run.sh`)
+
+**Windows:** Double-click **`Launch F1-Dashboard.bat`** (or run `run.bat`)
+
+**Or run directly from terminal:**
+```bash
 java -jar target/F1-Dashboard.jar
 ```
 
+> If you double-click the launcher before building, you'll see: *"Run 'mvn package' first to build, or copy F1-Dashboard.jar here."* — that means you need to complete Step 1.
+
 ### Distributing the app
+
 After building, copy these to share:
 - `target/F1-Dashboard.jar` – single executable (works on Mac & Windows)
 - `F1-Dashboard.command` – Mac launcher
