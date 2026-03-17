@@ -19,7 +19,7 @@ A Java Swing application displaying Formula One championship standings, construc
 
 ## How to Run
 
-**You must build the app before launching.** Double-clicking the launcher will not work until you have run the build step.
+**You must build the app before launching.** The launcher will not work until you have run the build step.
 
 ### Step 1: Build (required, do this first)
 
